@@ -22,7 +22,7 @@ jobs:
   fix:
     name: Autofix-Fix
     if: >-
-      github.repository == 'The-OpenROAD-Project/OpenROAD' &&
+      github.repository == 'vvbandeira/OpenROAD' &&
       (github.event.action == 'labeled'
         && github.event.label.name == 'autofix'
         && github.event.pull_request.head.repo.full_name == github.repository
