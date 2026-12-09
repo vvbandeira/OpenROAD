@@ -3,10 +3,10 @@ name: Format Code with pre commit trigger
 on:
   push:
     branches:
-    - master
+    - pr-autofix-trial
   pull_request:
     branches:
-    - master
+    - pr-autofix-trial
 
 jobs:
   Clang-Format:

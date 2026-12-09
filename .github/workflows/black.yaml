@@ -3,10 +3,10 @@ name: Lint Python
 on:
   push:
     branches:
-    - master
+    - pr-autofix-trial
   pull_request:
     branches:
-    - master
+    - pr-autofix-trial
 
 jobs:
   Black:

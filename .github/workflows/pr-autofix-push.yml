@@ -12,7 +12,7 @@ jobs:
     # GitHub loads this workflow from the default branch. Only process artifacts
     # from the exact producer workflow on same-repository PR branches.
     if: >-
-      github.repository == 'The-OpenROAD-Project/OpenROAD' &&
+      github.repository == 'vvbandeira/OpenROAD' &&
       github.event.workflow_run.event == 'pull_request' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.path == '.github/workflows/pr-autofix.yml' &&
