@@ -178,7 +178,7 @@ proc check_valid_path { path } {
     return true
   } else {
     puts "Invalid path, please retry."
-    return false
+        return false
   }
 }
 
@@ -187,7 +187,7 @@ proc check_valid_man_path { path } {
     return true
   } else {
     puts "Invalid man path, please retry."
-    return false
+        return false
   }
 }
 
