@@ -105,7 +105,7 @@ genyacc = rule(
         ),
         "_bison": attr.label(
             default = Label("@bison//:bison"),
-            cfg = "exec",
+            cfg="exec",
             executable = True,
         ),
         "_bison_pkgdatadir": attr.label(
@@ -114,7 +114,7 @@ genyacc = rule(
         ),
         "_m4": attr.label(
             default = Label("@bison//:m4"),
-            cfg = "exec",
+            cfg="exec",
             allow_single_file = True,
         ),
     },
