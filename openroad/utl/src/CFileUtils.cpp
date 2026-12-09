@@ -90,7 +90,7 @@ std::ifstream OpenInputStream(const std::string& filename, Logger* logger)
   if (!stream.is_open()) {
     logger->error(UTL, 16, "failed to open file {}", filename);
   }
-  return    stream;
+  return stream;
 }
 
 }  // namespace utl
